@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figurengenerator · Mathe und Physik</title>
+<style>
+  :root { --gruen: #B6D16A; --text: #141b26; --leise: #5b6576; --rand: #e2e7ef; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: #f6f8f2; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.01em; }
+  p.sub { color: var(--leise); margin: 0 0 28px; }
+  .raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  a.karte { display: block; padding: 20px; background: #fff; border: 1px solid var(--rand); border-top: 6px solid var(--gruen); border-radius: 12px; text-decoration: none; color: inherit; }
+  a.karte:hover, a.karte:focus-visible { border-color: #8fae3c; outline: none; box-shadow: 0 6px 18px rgba(20,27,38,.08); }
+  a.karte b { display: block; font-size: 19px; margin-bottom: 4px; }
+  a.karte span { color: var(--leise); font-size: 14.5px; }
+  footer { color: var(--leise); font-size: 13px; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Figurengenerator</h1>
+  <p class="sub">Figuren und Skizzen für Arbeitsblätter und Leistungsnachweise: einstellen, kopieren, in Word oder OneNote einfügen. Läuft im Browser, ohne Anmeldung, auch auf dem iPad.</p>
+  <div class="raster">
+    <a class="karte" href="apps/Mathe-Apps.html"><b>Mathematik</b><span>Koordinatensystem, Raumgeometrie, Brüche, Körper und Netze, Dreiecke, Winkel, Diagramme, Baumdiagramm, Verteilungen</span></a>
+    <a class="karte" href="apps/Physik-Apps.html"><b>Physik</b><span>Schaltpläne, Induktion, Bewegungs- und Messwertdiagramme, Kräfte, Optik, Wellen, Feldlinien, Energiefluss, Atomphysik</span></a>
+  </div>
+  <footer>Es werden keine personenbezogenen Daten verarbeitet. Vorlagen bleiben im eigenen Browser.</footer>
+</main>
+</body>
+</html>
